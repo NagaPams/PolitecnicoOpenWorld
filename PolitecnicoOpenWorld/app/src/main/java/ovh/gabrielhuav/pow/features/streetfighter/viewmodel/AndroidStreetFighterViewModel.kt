@@ -84,7 +84,6 @@ private class AndroidSfArcadeStore(
             difficulty = session.difficulty,
             baseDifficulty = session.baseDifficulty,
             paused = session.paused,
-            pendingBonus = session.pendingBonus,
         ),
     )
 
@@ -100,7 +99,6 @@ private class AndroidSfArcadeStore(
             difficulty = it.difficulty,
             baseDifficulty = it.baseDifficulty,
             paused = it.paused,
-            pendingBonus = it.pendingBonus,
         )
     }
 }
